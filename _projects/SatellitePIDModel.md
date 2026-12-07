@@ -8,10 +8,6 @@ image: /assets/images/Satellite.jpg
 
 
 
-**Team:** *Friday AM MAE 2250 ODP Final Project Team Table One (FAMMAE2250ODPFPTT1)*  
-**Client(s):** Cornell CALS Extension / E&J Gallo Winery / National Grape
-
----
 
 ## Technical Documentation
 

@@ -3,7 +3,7 @@ layout: project
 title: Fluid Mechanical Dissection Torque Convertor  
 description: Final project for MAE 3230
 technologies: [power tools]
-image: /assets/images/Satellite.jpg
+image: /assets/images/torqueCover.png
 ---
 
 

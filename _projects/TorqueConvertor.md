@@ -26,7 +26,4 @@ image: /assets/images/torqueCover.png
 
 ## Technical Documentation
 
-Your departmental portfolio page should have both videos embedded (or at least linked) and your portfolio should have at least a paragraph's worth of information listing (a) in general terms what you did and (b) with whom you worked, and what the division of labor was.
-
-
 One of the most challenging part of our torque converter project was figuring out the intricacies of the fluid mechanics. My teammates, James Dalvito, Isaac Kahn, Joshua Tchou, and Skyler Walcoff, and I worked closely together on nearly every part of the project. We spent dozens of hours studying, discussing, planning, drawing, and filming our videos. We talked thoroughly through how fluid moves through the torque converter, draw diagrams seen in the video, analyzed the equations and more. I personally edited the torque converter teardown video and created the outline for the video. I also worked with the rest of the team to understand a torque converter, break down the equations, and develop the mechanical dissection video. 

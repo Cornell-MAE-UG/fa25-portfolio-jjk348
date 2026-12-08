@@ -11,14 +11,8 @@ image: /assets/images/torqueCover.png
 
 ## Technical Documentation
 
-
-<embed src="{{ '/assets/thepdf.pdf' | relative_url }}" 
-       width="100%" 
-       height="800px" 
-       type="application/pdf">
-
-<p style="margin-top:10px;">
-  <a href="{{ '/assets/thepdf.pdf' | relative_url }}" target="_blank">
-    Download PDF
-  </a>
-</p>
+<video controls width="100%" preload="metadata"
+       poster="{{ '/assets/images/breakdownCover.png' | relative_url }}">
+  <source src="{{ '/assets/videos/BreakdownVideoV1.mp4' | relative_url }}" type="video/mp4">
+  Your browser can't play this video.
+</video>

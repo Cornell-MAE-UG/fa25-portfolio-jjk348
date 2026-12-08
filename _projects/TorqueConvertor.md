@@ -11,9 +11,18 @@ image: /assets/images/torqueCover.png
 
 <p>
   <a href="https://1drv.ms/v/c/8b2a4413b78c448f/IQA5oDbzzqnURp63AyeXlHUDARsDWIZ_EDRqjS8a5QBekVM?e=hm08SN" target="_blank" rel="noopener">
-    Watch Video (OneDrive)
+    Torque Converter Teardown Video 
   </a>
 </p>
+
+
+<p>
+  <a href="https://www.youtube.com/watch?v=JeuB8W3r1Og&feature=youtu.be"
+  target="_blank" rel="noopener">
+    Torque Converter Fluid-Mechanical Dissection 
+  </a>
+</p>
+
 
 ## Technical Documentation
 
